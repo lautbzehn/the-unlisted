@@ -144,6 +144,6 @@ I designed the product, set the editorial rules (independents only, honest score
 
 ## About
 
-<a href="https://www.icarianforge.com"><b>Icarian Forge</b></a> is my personal AI lab, where I build and test what I advise on. The code is © 2026 Dan West, all rights reserved; see [LICENSE](LICENSE). Map data © OpenStreetMap contributors, see [NOTICE](NOTICE).
+<a href="https://www.icarianforge.com"><b>Icarian Forge</b></a> is my personal AI lab, where I build and test what I advise on. The code is mine, all rights reserved; see [LICENSE](LICENSE). Map data © OpenStreetMap contributors, see [NOTICE](NOTICE).
 
 **Get in touch:** [LinkedIn](https://www.linkedin.com/in/dan-w-21b8a561/) · hello@icarianforge.com
