@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://unlisted.icarianforge.com"><img alt="Live" src="https://img.shields.io/badge/Live-unlisted.icarianforge.com-f97343?style=flat-square&labelColor=1c1917"></a>
   <a href="https://github.com/lautbzehn/the-unlisted/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/lautbzehn/the-unlisted/ci.yml?branch=main&style=flat-square&label=CI&labelColor=1c1917"></a>
-  <img alt="253 places" src="https://img.shields.io/badge/places-253_human--reviewed-34d399?style=flat-square&labelColor=1c1917">
+  <img alt="335 places" src="https://img.shields.io/badge/places-335_human--reviewed-34d399?style=flat-square&labelColor=1c1917">
   <img alt="Astro" src="https://img.shields.io/badge/Astro-7-bc52ee?style=flat-square&labelColor=1c1917&logo=astro&logoColor=white">
   <img alt="Cloudflare Workers and D1" src="https://img.shields.io/badge/Cloudflare-Workers_·_D1-f38020?style=flat-square&labelColor=1c1917&logo=cloudflare&logoColor=f38020">
   <img alt="Claude" src="https://img.shields.io/badge/AI-Claude_+_web_search-d97757?style=flat-square&labelColor=1c1917&logo=anthropic&logoColor=d97757">
@@ -61,7 +61,7 @@ flowchart TB
   D --> S["Selection<br/>dedupe · match to map · balance"]
   S --> R["AI research<br/>drafts each card"]
   R --> H{"Human review"}
-  H -- approved --> L["Live guide<br/>253 places"]
+  H -- approved --> L["Live guide<br/>335 places"]
   H -- skipped --> X["Left out, with the reason kept"]
 ```
 
